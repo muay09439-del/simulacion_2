@@ -6,7 +6,7 @@ Created on Mon Dec  7 16:36:09 2026
 """
 import streamlit as st
 import pandas as pd
-import matplotlib.pyplot as plt
+import plotly.express as px
 
 # 1. Configuración de la página (opcional pero recomendado)
 st.title("Análisis de Ventas")
@@ -29,20 +29,19 @@ valor = st.number_input("Inserta el valor por el que quieres multiplicar:", valu
 # 4. Calcular la columna (Solo si el valor es mayor a 0)
 if valor > 0:
     df_ventas["venta"] = df_ventas["price"] * valor
-
-    # 5. Graficar
     df_venta_ordenado = df_ventas.sort_values(by="venta", ascending=False).head(20)
     
-    fig, ax = plt.subplots(figsize=(10, 5))
-    ax.bar(df_venta_ordenado["name"], df_venta_ordenado["venta"], color="skyblue", edgecolor="black")
-    ax.set_xlabel("Producto")
-    ax.set_ylabel("Venta")
-    ax.set_title("Ventas por producto (Top 20)")
-    plt.xticks(rotation=45, ha="right")
-    plt.tight_layout()
+    # CREAR EL GRÁFICO CON PLOTLY (Una sola línea)
+    fig = px.bar(
+        df_venta_ordenado, 
+        x="name", 
+        y="venta", 
+        title="Ventas por producto (Top 20)",
+        labels={"name": "Producto", "venta": "Venta"}
+    )
     
-    # Mostrar el gráfico en Streamlit
-    st.pyplot(fig)
+    # Mostrar en Streamlit
+    st.plotly_chart(fig, use_container_width=True)
 
 # 6. Buscador de productos (con st.text_input en lugar de input())
 st.subheader("Buscador de productos")

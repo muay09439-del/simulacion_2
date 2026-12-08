@@ -1,0 +1,101 @@
+sku,name,category,price,currency,stock,ean13,active
+SKU-00001,Wireless Mouse,Electronics,27.12,EUR,756,8417710028286,false
+SKU-00002,Wireless Mouse (Black),Electronics,105.74,EUR,332,8438335028826,true
+SKU-00003,Wireless Mouse (White),Electronics,444.96,EUR,347,8494837997737,true
+SKU-00004,Wireless Mouse (Grey),Electronics,134.16,EUR,15,8480937869078,true
+SKU-00005,Wireless Mouse (Blue),Electronics,40.08,EUR,788,8400327102909,true
+SKU-00006,Mechanical Keyboard,Electronics,57.21,EUR,3,8422293023183,true
+SKU-00007,Mechanical Keyboard (Black),Electronics,417.98,EUR,596,8470249311882,true
+SKU-00008,Mechanical Keyboard (White),Electronics,156.57,EUR,578,8457240159413,true
+SKU-00009,Mechanical Keyboard (Grey),Electronics,203.96,EUR,70,8407479571248,true
+SKU-00010,Mechanical Keyboard (Blue),Electronics,417.10,EUR,848,8427988330810,true
+SKU-00011,USB-C Hub,Electronics,26.66,EUR,623,8419391118618,true
+SKU-00012,USB-C Hub (Black),Electronics,395.36,EUR,691,8439936287677,true
+SKU-00013,USB-C Hub (White),Electronics,170.41,EUR,793,8461800795118,true
+SKU-00014,USB-C Hub (Grey),Electronics,230.87,EUR,290,8483742790087,true
+SKU-00015,USB-C Hub (Blue),Electronics,262.57,EUR,644,8489164357888,true
+SKU-00016,"27"" Monitor",Electronics,124.41,EUR,845,8463646920374,true
+SKU-00017,"27"" Monitor (Black)",Electronics,103.66,EUR,141,8411021792585,true
+SKU-00018,"27"" Monitor (White)",Electronics,67.07,EUR,160,8432038395642,true
+SKU-00019,"27"" Monitor (Grey)",Electronics,302.38,EUR,512,8454692625883,true
+SKU-00020,"27"" Monitor (Blue)",Electronics,266.19,EUR,228,8430277880257,true
+SKU-00021,Noise-Cancelling Headphones,Electronics,39.51,EUR,482,8434221237967,true
+SKU-00022,Noise-Cancelling Headphones (Black),Electronics,38.24,EUR,676,8435767298354,true
+SKU-00023,Noise-Cancelling Headphones (White),Electronics,434.70,EUR,1,8425572175043,true
+SKU-00024,Noise-Cancelling Headphones (Grey),Electronics,74.53,EUR,608,8415270146331,true
+SKU-00025,Noise-Cancelling Headphones (Blue),Electronics,136.12,EUR,642,8448075461830,true
+SKU-00026,Webcam 1080p,Electronics,51.78,EUR,723,8484481805353,false
+SKU-00027,Webcam 1080p (Black),Electronics,80.97,EUR,886,8452121914061,true
+SKU-00028,Webcam 1080p (White),Electronics,61.60,EUR,309,8473849853849,true
+SKU-00029,Webcam 1080p (Grey),Electronics,32.91,EUR,688,8413108450989,true
+SKU-00030,Webcam 1080p (Blue),Electronics,60.83,EUR,835,8400644380017,true
+SKU-00031,Portable SSD 1TB,Electronics,276.32,EUR,23,8431633407878,true
+SKU-00032,Portable SSD 1TB (Black),Electronics,18.73,EUR,798,8447278294316,true
+SKU-00033,Portable SSD 1TB (White),Electronics,439.46,EUR,413,8439941848511,true
+SKU-00034,Portable SSD 1TB (Grey),Electronics,315.11,EUR,780,8445877641974,false
+SKU-00035,Portable SSD 1TB (Blue),Electronics,352.47,EUR,435,8414620877685,true
+SKU-00036,Coffee Grinder,Home,159.28,EUR,661,8469101915485,true
+SKU-00037,Coffee Grinder (Black),Home,264.33,EUR,512,8495544953714,true
+SKU-00038,Coffee Grinder (White),Home,273.86,EUR,735,8427214367105,true
+SKU-00039,Coffee Grinder (Grey),Home,418.59,EUR,787,8411071200924,true
+SKU-00040,Coffee Grinder (Blue),Home,31.54,EUR,388,8471402321360,true
+SKU-00041,Desk Lamp,Home,434.01,EUR,167,8409484722162,true
+SKU-00042,Desk Lamp (Black),Home,194.65,EUR,673,8403347487538,false
+SKU-00043,Desk Lamp (White),Home,274.16,EUR,170,8496693911287,true
+SKU-00044,Desk Lamp (Grey),Home,107.61,EUR,854,8491046272194,true
+SKU-00045,Desk Lamp (Blue),Home,129.73,EUR,27,8480175765673,true
+SKU-00046,Ceramic Mug,Home,46.29,EUR,641,8490880091651,false
+SKU-00047,Ceramic Mug (Black),Home,105.88,EUR,186,8419171198713,true
+SKU-00048,Ceramic Mug (White),Home,250.23,EUR,898,8475935684493,true
+SKU-00049,Ceramic Mug (Grey),Home,160.36,EUR,689,8481130352313,true
+SKU-00050,Ceramic Mug (Blue),Home,205.70,EUR,140,8470575424074,true
+SKU-00051,Throw Blanket,Home,292.52,EUR,725,8404407909396,true
+SKU-00052,Throw Blanket (Black),Home,409.70,EUR,305,8491257631010,true
+SKU-00053,Throw Blanket (White),Home,91.27,EUR,277,8467208406399,true
+SKU-00054,Throw Blanket (Grey),Home,370.78,EUR,211,8493606885685,true
+SKU-00055,Throw Blanket (Blue),Home,317.80,EUR,241,8462781545775,true
+SKU-00056,Wall Clock,Home,428.75,EUR,91,8425734340748,true
+SKU-00057,Wall Clock (Black),Home,279.26,EUR,128,8480867508496,true
+SKU-00058,Wall Clock (White),Home,257.28,EUR,113,8487808033614,true
+SKU-00059,Wall Clock (Grey),Home,359.27,EUR,548,8495392266544,true
+SKU-00060,Wall Clock (Blue),Home,293.38,EUR,78,8497873198962,true
+SKU-00061,Yoga Mat,Sports,339.35,EUR,573,8458412895421,true
+SKU-00062,Yoga Mat (Black),Sports,295.71,EUR,302,8463922581239,true
+SKU-00063,Yoga Mat (White),Sports,201.17,EUR,788,8400312886643,true
+SKU-00064,Yoga Mat (Grey),Sports,383.79,EUR,78,8462216747156,true
+SKU-00065,Yoga Mat (Blue),Sports,287.72,EUR,312,8436247460241,true
+SKU-00066,Running Shoes,Sports,98.15,EUR,19,8421854398190,true
+SKU-00067,Running Shoes (Black),Sports,377.32,EUR,415,8478838877263,false
+SKU-00068,Running Shoes (White),Sports,387.21,EUR,179,8415592683083,true
+SKU-00069,Running Shoes (Grey),Sports,346.56,EUR,300,8457121752272,false
+SKU-00070,Running Shoes (Blue),Sports,47.19,EUR,264,8456917510344,true
+SKU-00071,Water Bottle,Sports,192.01,EUR,382,8441738365846,true
+SKU-00072,Water Bottle (Black),Sports,440.78,EUR,115,8403363860747,true
+SKU-00073,Water Bottle (White),Sports,302.95,EUR,431,8476383977080,true
+SKU-00074,Water Bottle (Grey),Sports,208.76,EUR,481,8466086099832,true
+SKU-00075,Water Bottle (Blue),Sports,200.84,EUR,717,8415502136084,true
+SKU-00076,Resistance Bands,Sports,44.44,EUR,461,8425678290403,true
+SKU-00077,Resistance Bands (Black),Sports,205.74,EUR,713,8468229996482,true
+SKU-00078,Resistance Bands (White),Sports,137.03,EUR,641,8454244505031,true
+SKU-00079,Resistance Bands (Grey),Sports,231.60,EUR,803,8448593627917,true
+SKU-00080,Resistance Bands (Blue),Sports,95.82,EUR,202,8443719138554,true
+SKU-00081,Data Analysis Handbook,Books,170.40,EUR,652,8431953328545,true
+SKU-00082,Data Analysis Handbook (Black),Books,17.29,EUR,618,8440437220572,true
+SKU-00083,Data Analysis Handbook (White),Books,81.17,EUR,566,8417698937538,true
+SKU-00084,Data Analysis Handbook (Grey),Books,19.07,EUR,623,8485954727954,true
+SKU-00085,Data Analysis Handbook (Blue),Books,183.92,EUR,434,8498195147584,false
+SKU-00086,SQL Pocket Guide,Books,24.79,EUR,474,8464118897332,true
+SKU-00087,SQL Pocket Guide (Black),Books,212.39,EUR,748,8433976817387,true
+SKU-00088,SQL Pocket Guide (White),Books,245.78,EUR,184,8454388537607,false
+SKU-00089,SQL Pocket Guide (Grey),Books,355.71,EUR,306,8435194284166,true
+SKU-00090,SQL Pocket Guide (Blue),Books,129.65,EUR,742,8491404342441,true
+SKU-00091,Spreadsheet Basics,Books,220.91,EUR,496,8449308676156,true
+SKU-00092,Spreadsheet Basics (Black),Books,235.80,EUR,208,8430809202766,true
+SKU-00093,Spreadsheet Basics (White),Books,276.39,EUR,859,8455037225107,true
+SKU-00094,Spreadsheet Basics (Grey),Books,347.72,EUR,0,8421318519278,true
+SKU-00095,Spreadsheet Basics (Blue),Books,424.09,EUR,336,8462548578786,true
+SKU-00096,Notebook A5,Office,66.20,EUR,654,8483040514937,true
+SKU-00097,Notebook A5 (Black),Office,160.75,EUR,601,8419908113474,true
+SKU-00098,Notebook A5 (White),Office,99.45,EUR,562,8492046547471,false
+SKU-00099,Notebook A5 (Grey),Office,327.86,EUR,661,8425773246469,true
+SKU-00100,Notebook A5 (Blue),Office,236.06,EUR,405,8471191421872,true

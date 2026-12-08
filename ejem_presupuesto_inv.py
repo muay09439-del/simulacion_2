@@ -15,7 +15,7 @@ st.title("Análisis de Ventas")
 @st.cache_data
 def procesar_datos():
     # Asegúrate de que la ruta sea correcta
-  pd.read_csv("products-100.csv")
+   df_ventas = pd.read_csv("products-100.csv")
     return df_ventas
 
 # Ejecutamos la función y guardamos el resultado

@@ -9,7 +9,7 @@ import pandas as pd
 import plotly.express as px
 
 # 1. Configuración de la página (opcional pero recomendado)
-st.title("Análisis de Ventas")
+st.title("Simulacion de Ventas")
 
 # 2. Cargar datos (Nota: La función DEBE tener un return)
 @st.cache_data
@@ -20,7 +20,7 @@ def procesar_datos():
 
 # Ejecutamos la función y guardamos el resultado
 df_ventas = procesar_datos()
-st.write("Vista previa de los datos:")
+#st.write("Vista previa de los datos:")
 st.dataframe(df_ventas.head()) # Muestra la tabla en la web
 
 # 3. Pedir el valor con st.number_input (en lugar de input())
@@ -29,7 +29,9 @@ valor = st.number_input("Inserta el valor por el que quieres multiplicar:", valu
 # 4. Calcular la columna (Solo si el valor es mayor a 0)
 if valor > 0:
     df_ventas["venta"] = df_ventas["price"] * valor
-    df_venta_ordenado = df_ventas.sort_values(by="venta", ascending=False).head(20)
+    df_venta_ordenado = df_ventas.sort_values(by="venta", ascending=False).head(10)
+    st.write("Vista previa de los datos (con la columna de venta):")
+    st.dataframe(df_ventas)
     
     # CREAR EL GRÁFICO CON PLOTLY (Una sola línea)
     fig = px.bar(

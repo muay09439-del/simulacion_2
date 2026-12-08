@@ -15,7 +15,7 @@ st.title("Análisis de Ventas")
 @st.cache_data
 def procesar_datos():
     # Asegúrate de que la ruta sea correcta
-    df_ventas = pd.read_csv(r"C:\Users\juan_munoz\OneDrive - CORPORATIVO FRAGUA\Escritorio\ejemplo\products-100.csv")
+  pd.read_csv("products-100.csv")
     return df_ventas
 
 # Ejecutamos la función y guardamos el resultado

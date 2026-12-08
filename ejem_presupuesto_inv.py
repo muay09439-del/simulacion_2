@@ -7,6 +7,7 @@ Created on Mon Dec  7 16:36:09 2026
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+import io
 
 # 1. Configuración de la página (opcional pero recomendado)
 st.title("Simulacion de Ventas")
@@ -32,6 +33,17 @@ if valor > 0:
     df_venta_ordenado = df_ventas.sort_values(by="venta", ascending=False).head(10)
     st.write("Vista previa de los datos (con la columna de venta):")
     st.dataframe(df_ventas)
+    buffer = io.BytesIO()
+    with pd.ExcelWriter(buffer, engine='openpyxl') as writer:
+        df_ventas.to_excel(writer, index=False, sheet_name='Ventas')
+    
+    # Crear el botón de descarga para Excel
+    st.download_button(
+        label="Descargar datos en Excel",
+        data=buffer.getvalue(),
+        file_name='ventas_calculadas.xlsx',
+        mime='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+    )
     
     # CREAR EL GRÁFICO CON PLOTLY (Una sola línea)
     fig = px.bar(
@@ -59,3 +71,4 @@ if resultado_nombre:
         st.success(f"El producto **{resultado_nombre}** cuesta: **${precio}** y hay en stock: **{stock}**")
     else:
         st.error("No se encontró el producto.")
+        

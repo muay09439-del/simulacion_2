@@ -21,7 +21,7 @@ def procesar_datos():
 # Ejecutamos la función y guardamos el resultado
 df_ventas = procesar_datos()
 #st.write("Vista previa de los datos:")
-st.dataframe(df_ventas.head()) # Muestra la tabla en la web
+#st.dataframe(df_ventas.head()) # Muestra la tabla en la web
 
 # 3. Pedir el valor con st.number_input (en lugar de input())
 valor = st.number_input("Inserta el valor por el que quieres multiplicar:", value=1.0)
